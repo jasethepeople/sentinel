@@ -22,7 +22,7 @@ classifiers = [
   "Topic :: Security",
 ]
 dependencies = [
-  "cryptography>=50,<51",
+  "cryptography>=50,<52",
   "langgraph>=1,<2",
   "langgraph-checkpoint-sqlite>=3,<4",
   "mcp>=1.30,<2",
